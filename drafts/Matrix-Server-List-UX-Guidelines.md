@@ -9,6 +9,12 @@ All the data mentioned in the UX is collected by the list operator and provided 
 
 Unless the client is geard towards advanced users that at least know what an IP-Address is, it should probably just select a server automatically based on country/legislation and not overwhelm the user. To the user the most relevant thing is just the server name, as it forms part of the username.
 
+## Automatic selection for default
+
+For mobile clients, it is not really feasible to provide a good user experience that allows a user to pick a homeserver based on data. Therefore we recommend to just do automatic selection on mobile and defer to the matrix.org website picker (once it exists) and guide users to select a homeserver there.
+
+Alternatively, the mobile client could offer a creative solution, like a "tinder style" swiping selection (where it shows a full screen card of a potential server and some of its data and the user can then swipe left and right to select) or a tinder for criteria… but we don't recommend anything here and leave it up to the client implementors.
+
 ## Metadata of a server
 
 Basic metadata should be presented when viewing a server's details. Some might also be shown in a list/grid/overview.
