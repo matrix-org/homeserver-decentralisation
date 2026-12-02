@@ -2,6 +2,9 @@
 
 This document is trying to describe how we envision the user experience in a client for finding a Matrix homeserver. This is in addition to a more thorough server picker on the matrix.org website.
 
+> [!NOTE]  
+> This document is to be read in combination with the [Matrix.org Foundation Server List Policy](./Matrix-Foundation-Server-List-Policy.md).
+
 In general the client might either redirect the user to the matrix.org web server picker (TBD) for registering, or show its own UI. 
 There are many options for client UIs. It might be a wizard style, guiding the user through selecting a few filters and then recommending a small list of servers. It might also just pick a random one based on the selection, but still allowing the user to change the selection. It could also be a list or grid based overview of all servers, allowing the user to apply filters like in an online shop and so on.  
 Unless the client is geard towards advanced users that at least know what an IP-Address is though, it should probably just select a server automatically based on country/legislation and not overwhelm the user. To the user the most relevant thing is just the server name, as it forms part of the username. Also see section below about automatic selection.
