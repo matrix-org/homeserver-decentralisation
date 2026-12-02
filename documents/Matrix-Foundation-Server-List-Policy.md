@@ -1,23 +1,23 @@
-# Matrix Foundation Server List Policy
+# The Matrix.org Foundation Server List Policy
 
-This document describes the policy for the Matrix Foundation Server List, which is a list of trusted Matrix servers that meet certain criteria.
+This document describes the policy for the Matrix.org Foundation Server List, which is a list of trusted Matrix servers that meet certain criteria.
 The policy is intended to ensure that the servers on the list are reliable, secure, and provide a good user experience.
 The main audience for this list is for new users, not familiar with the wider Matrix network and how to participate in it (maybe even switching from other platforms like Whatsapp, Signal, Facebook Messenger, Discord etc).
 Newcomers should effectively be able to pick one "blindly" and end up on a server comparably reliable and trustworthy as the [Foundation's own public homeserver](https://matrix.org/homeserver/about/).
 
-The criteria outlined below are specific to the Matrix Foundation Server List and are not intended to be a comprehensive set of requirements for all lists of Matrix servers. The Matrix Foundation Server List is intended to be a curated and also opinionated list of servers.  
+The criteria outlined below are specific to the Matrix.org Foundation Server List and are not intended to be a comprehensive set of requirements for all lists of Matrix servers. The Matrix.org Foundation Server List is intended to be a curated and also opinionated list of servers.  
 The policy outlined here may be used for other or as the basis for other lists of Matrix servers.
 
 > [!NOTE]  
 > This document does not describe or formalize the list itself, but rather the policy a homeserver must meet to be included in the list. The list itself and its format is maintained separately and may be updated independently of this policy.  
-> In contrast to the policy, the list specification can be used by anyone to host their own list of servers, and the criteria outlined in this document are only applicable to the Matrix Foundation Server List.
+> In contrast to the policy, the list specification can be used by anyone to host their own list of servers, and the criteria outlined in this document are only applicable to the Matrix.org Foundation Server List.
 
-Interpretation, changes and implementation of the policy are handled by the Matrix Foundation Homeserver Decentralisation Working Group.  
+Interpretation, changes and implementation of the policy are handled by the Matrix.org Foundation Homeserver Decentralisation Working Group.  
 According to the WGs charter, the WG periodically updates the list. There are not guarantuees towards processing time, but it is the goal to automate as much as possible and react promptoly to issues.
 
 ---
 
-## To be included in the Matrix Foundation Server List, a server must meet the following criteria
+## To be included in the Matrix.org Foundation Server List, a server must meet the following criteria
 
 1. The server must be running a recent version of the Matrix server software ([https://matrix.org/ecosystem/servers/](https://matrix.org/ecosystem/servers/)) that is actively maintained and receives security updates. As a point of reference what we expect, the explanations mentioned here can be taken: https://cyberessentials.online/cyber-essentials-patch-management-explained/
 2. The backups are set up to meet a recovery point objective (RPO) of 24 hours. (https://en.wikipedia.org/wiki/IT_disaster_recovery) We do not expect any RTO, but an off-site backup.
