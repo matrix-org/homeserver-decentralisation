@@ -25,7 +25,7 @@ According to the WGs charter, the WG periodically updates the list. There are no
 4. The server commits to giving at least 14 days notice prior to changes to the features it offers. This aims to reduce user frustration, if the server suddenly changes its offering.
 5. The homeserver intends to operate for the long term.
 6. The homeserver is advertised as operating for the public. The onboarding needs to be open for anyone and the process (any steps necessary for signup) are clearly defined and published by the admins.
-7. The homeserver server takes appropriate mitigations to prevent sign-ups automated abuse (email, CAPTCHA, token-based approaches, rate-limiting).
+7. The homeserver server takes appropriate mitigations to prevent sign-ups automated abuse and spam (email, CAPTCHA, token-based approaches, rate-limiting).
 8. The server participates in the open Matrix federated network. (It may use a blocklist for moderation purposes, but needs to generally allow federation.)
 9. The server provides a human readable website on the servers domain to allow people to find the information about their account (eg. reset password, find the login to the webclient…) with at least the following information:
     - Who administrates it?
@@ -36,7 +36,7 @@ According to the WGs charter, the WG periodically updates the list. There are no
     - Hosting components legislation (see appendix)
     - How can a homeserver user manage its own account, specifically describing the process to recover a lost password.
 10. The server supports a well-known support endpoint according to the Matrix spec: https://spec.matrix.org/unstable/client-server-api/#getwell-knownmatrixsupport
-11. The server has a moderation policy that aligns with the [Matrix code of conduct](https://matrix.org/legal/code-of-conduct/).
+11. The server has a moderation policy that aligns with the [Matrix code of conduct](https://matrix.org/legal/code-of-conduct/). This must include a commitment on how fast abuse are processed.
 
 ## A server may be removed for the following reasons
 
