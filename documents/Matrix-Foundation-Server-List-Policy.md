@@ -20,6 +20,7 @@ According to the WGs charter, the WG periodically updates the list. There are no
 ## To be included in the Matrix.org Foundation Server List, a server must meet the following criteria
 
 1. The server must be running a recent version of the Matrix server software ([https://matrix.org/ecosystem/servers/](https://matrix.org/ecosystem/servers/)) that is actively maintained and receives security updates. As a point of reference what we expect, the explanations mentioned here can be taken: https://cyberessentials.online/cyber-essentials-patch-management-explained/
+    - The server software must be at least rated "Great" or "Excellent" according to [MSC4598](https://github.com/matrix-org/matrix-spec-proposals/pull/4598) or equivalent according to [MSC4572](https://github.com/matrix-org/matrix-spec-proposals/pull/4572)
 2. The backups are set up to meet a recovery point objective (RPO) of 24 hours. (https://en.wikipedia.org/wiki/IT_disaster_recovery) We do not expect any RTO, but an off-site backup.
 3. Multiple people have root access to the server and know how to operate and manage it.
 4. The server has a clear policy on how stable its offering is. This means the admins communicate what time frame they will offer between announcing and applying a meaningful reduction to the provided feature set. (This aims to reduce user frustration, if the server suddenly changes its offer.)
