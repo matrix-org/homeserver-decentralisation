@@ -56,7 +56,9 @@ If you want to get involved, join a meeting or just follow our progress, feel fr
 ### Step 3
 
 - Start ~~supporting and~~ pushing guides and best-practices for server operators (_T&S Workgroup is already on this topic_)
-- Work on making funding easier. Provide funding tools built in to/bolted on to matrix and/or Homeserver and/or clients
+- Work on making funding a homeserver easier.
+  - Provide funding tools built in to/bolted on to matrix and/or Homeserver and/or clients
+  - Lower resource requirements or build tools to manage and limit resource requirements
 - Work on Account portability
 
 ## Out of Scope
