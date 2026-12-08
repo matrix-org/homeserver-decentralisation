@@ -42,11 +42,13 @@ If you want to get involved, join a meeting or just follow our progress, feel fr
 
 - Finalize a first version of a process to apply
 - Populate initial list with a small amount of data from well-known servers
+  - Criteria might not be that strictly layed out yet
 - Implement a rudimentary Web Server Picker
 
 ### Step 2
 
 - Start promoting the list (eg. reach out to homeserver operator communities)
+  - Over time gradually tighten criteria
 - Talk to client & server implementers (how might a client UX look)
 - Iterate on the application process as a server admin (automating as much as possible)
 - Iterate on the "consuming" of the list (integrate into clients, more formal list format)
@@ -54,6 +56,9 @@ If you want to get involved, join a meeting or just follow our progress, feel fr
 ### Step 3
 
 - Start ~~supporting and~~ pushing guides and best-practices for server operators (_T&S Workgroup is already on this topic_)
+- Work on making funding a homeserver easier.
+  - Provide funding tools built in to/bolted on to matrix and/or Homeserver and/or clients
+  - Lower resource requirements or build tools to manage and limit resource requirements
 - Work on Account portability
 
 ## Out of Scope
